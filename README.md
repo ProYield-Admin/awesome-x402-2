@@ -61,6 +61,8 @@ MCP (Model Context Protocol) servers that enable AI agents to interact with x402
 
 ## Tools & Infrastructure
 
+- [OLEG x402 Tools (fored.id)](https://x402.fored.id) - 90+ pay-per-call security, TLS, DNS, SEO, Solidity, and GitHub audit APIs with Streamable HTTP MCP (`/mcp`) and `.well-known/x402` discovery, settled in USDC on Base.
+
 - [x402scan.com](https://x402scan.com) - x402 ecosystem explorer. Tracks live x402 endpoints, transaction volumes, and reliability.
 - [x402.eco](https://x402.eco) - Community-built ecosystem directory for x402 services.
 
