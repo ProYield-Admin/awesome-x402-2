@@ -43,6 +43,7 @@ Projects offering pay-per-call APIs via x402.
 | [CDAS](https://x402.org/ecosystem) | Crypto Data Analytics Service | - | USDC | ✅ Live |
 | [JMT x402 Agent Tools](https://jmt-x402-proxy.jmthomasofficial.workers.dev) | 25 paid endpoints: web search, AI analysis, crypto data, SEC filings, company intel, news briefing, sentiment, macro dashboard. USDC on Base. | 25 | USDC (Base) | ✅ Live |
 
+| [AgentPay](https://agentpay.help) | Wallet risk screening (OFAC sanctions, scam flags, tx patterns — $0.05), token safety, approval risk, and 70 pay-per-call APIs on Base. Remote MCP (72 tools), OpenAPI 3.0, llms.txt. No API keys — wallet is auth. | 70 | USDC (Base) | ✅ Live |
 > **Add your project!** Open a PR to add your x402-enabled service.
 
 ## SDKs & Libraries
